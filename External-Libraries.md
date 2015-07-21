@@ -1,0 +1,6 @@
+* Authentication: [Devise](https://github.com/plataformatec/devise)
+* Form helpers: [Simple Form](https://github.com/plataformatec/simple_form)
+* Media upload/processing: [Paperclip](https://github.com/thoughtbot/paperclip) and [Paperclip AV Transcoder](https://github.com/ruby-av/paperclip-av-transcoder)
+* Comments: [acts_as_commentable](https://github.com/jackdempsey/acts_as_commentable)
+* Search: [ElasticSearch](https://github.com/elastic/elasticsearch-rails)
+* Settings: [Ledermann Rails Settings](https://github.com/ledermann/rails-settings)
