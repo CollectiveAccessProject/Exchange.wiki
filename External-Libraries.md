@@ -4,7 +4,7 @@
 * Comments: [acts_as_commentable](https://github.com/jackdempsey/acts_as_commentable)
 * Search: [ElasticSearch](https://github.com/elastic/elasticsearch-rails)
 * Settings: [Ledermann Rails Settings](https://github.com/ledermann/rails-settings)
-* File attachments (local file upload support): [PaperClip]([https://github.com/thoughtbot/paperclip])
+* File attachments (local file upload support): [PaperClip](https://github.com/thoughtbot/paperclip)
 * Media previews: [Dragonfly](http://markevans.github.io/dragonfly/)
 * Revision logging: [PaperTrail](https://github.com/airblade/paper_trail)
 * Role-based authorization: [Pundit](https://github.com/elabs/pundit)
