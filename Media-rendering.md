@@ -1,10 +1,10 @@
 Supported versions (use for both media preview and rendering):
 
-icon: 72x72
-thumbnail: 200x160
-medium: 400x400
-large: 1000x1000
-huge: 2000x2000
+* icon: 72x72
+* thumbnail: 200x160
+* medium: 400x400
+* large: 1000x1000
+* huge: 2000x2000
 
 Supported options (media rendering):
 
