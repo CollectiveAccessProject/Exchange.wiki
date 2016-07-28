@@ -6,6 +6,8 @@ Supported versions (use for both media preview and rendering):
 * large: 1000x1000
 * huge: 2000x2000
 
+Sizes are defined in app/helpers/application_helper.rb
+
 Supported options (media rendering):
 
 :static => force media to be rendered as a static image if possible. For preview frame will be used.
