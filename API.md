@@ -32,7 +32,62 @@ This URL will return the "Berlin photograph" collection object matches sorted by
 
 ### Detail
 
-https://[server]/api/detail/[id]
+The detail endpoint returns all content for a specific item. Items are selected using numeric ids. These ids are used in Exchange resource URLs and returned by the search service.
+
+The search API is invoked using a URL in this format:
+
+`https://[server]/api/detail/[id]`
+
+For example `https://[server]/api/detail/10557` will return this:
+
+`{
+    "api_version": 1.0,
+    "generated": "2020-05-01T11:20:20-04:00",
+    "data": {
+        "id": 10557,
+        "slug": "berlin-nude",
+        "title": "Berlin Nude  ",
+        "subtitle": "1984/1.277.11",
+        "copyright_license": "All Rights Reserved",
+        "copyright_notes": "",
+        "access": 0,
+        "forked_from_resource_id": null,
+        "created_at": "2016-10-04T14:54:56.000-04:00",
+        "updated_at": "2019-05-27T03:13:30.000-04:00",
+        "body_text": "<strong>Accession Number</strong><br />1984/1.277.11<br /><br /><strong>Title</strong><br />Berlin Nude <br /><br /><strong>Artist(s)</strong><br /><a href=\"../../quick_search/query?utf8=true&q=artist:&quot;Helmut Newton&quot;\">Helmut Newton</a><br /><br /><strong>Artist Nationality</strong><br /><a href=\"../../quick_search/query?utf8=true&q=artist_nationality:&quot;Australian&quot;\">Australian</a><br /><br /><strong>Object Creation Date</strong><br /><a href=\"../../quick_search/query?utf8=true&q=date_created:&quot;1977&quot;\">1977</a><br /><br /><strong>Medium & Support</strong><br /><a href=\"../../quick_search/query?utf8=true&q=medium:&quot;gelatin silver print on paper&quot;\">gelatin silver print on paper</a><br /><br /><strong>Dimensions</strong><br /> 8 1/16 in x 12 3/16 in (20.48 cm x 30.96 cm)<br /><br /><strong>Credit Line</strong><br /><a href=\"../../quick_search/query?utf8=true&q=credit_line:&quot;Gift of Gerald and Selma Lotenberg&quot;\">Gift of Gerald and Selma Lotenberg</a><br /><br /><strong>Subject matter</strong><br />A photograph from a portfolio of images in which Helmut Newton depicts celebrities, designers and models in highly contrived poses and often placed in decadent scenes. In this photograph, a woman lays in a bed, wearing only a bra. Her head awkwardly rests on pillows as she leans back on one elbow. Her legs disappear under the sheets which are pulled back to display her body. A bedside light increases the sense that her body is distorted.<br /><br /><strong>Physical Description</strong><br />This photograph depicts a nude woman reclining on a bed, smiling and gazing back at the viewer. <br /><br /><strong>Primary Object Classification</strong><br /><a href=\"../../quick_search/query?utf8=true&q=classification:&quot;Photograph&quot;\">Photograph</a><br /><br /><strong>Collection Area</strong><br /><a href=\"../../quick_search/query?utf8=true&q=collection_area:&quot;Photography&quot;\">Photography</a><br /><br /><strong>Rights</strong><br />If you are interested in using an image for a publication, please visit <a href=\"http://umma.umich.edu/request-image\" target=\"_blank\">http://umma.umich.edu/request-image</a> for more information and to fill out the online Image Rights and Reproductions Request Form.",
+        "author_name": null,
+        "in_response_to_resource_id": null,
+        "on_display": false,
+        "location": null,
+        "artist": "Helmut Newton",
+        "start_date": "1977.0101",
+        "end_date": "1977.1231235959",
+        "classification": "Photograph",
+        "additional_classification": "",
+        "medium": "gelatin silver print",
+        "support": "paper",
+        "style": "",
+        "artist_nationality": "Australian",
+        "subject_matter": "A photograph from a portfolio of images in which Helmut Newton depicts celebrities, designers and models in highly contrived poses and often placed in decadent scenes. In this photograph, a woman lays in a bed, wearing only a bra. Her head awkwardly rests on pillows as she leans back on one elbow. Her legs disappear under the sheets which are pulled back to display her body. A bedside light increases the sense that her body is distorted.",
+        "keywords": [
+            "females",
+            "nudes",
+            "bed",
+            "reclining",
+            "modern and contemporary art",
+            "female",
+            "nudes (representations)",
+            "reclining",
+            "beds (furniture)",
+            "bedrooms",
+            "sheets (bed coverings)",
+            "interior spaces (spaces by location)",
+            "night tables"
+        ],
+        "type": "Collection object"
+    }
+}`
+
 
 ## Authentication
 
