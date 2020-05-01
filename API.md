@@ -30,6 +30,8 @@ Options other than `item_type` and `query` can be appended to the URL as paramet
 
 This URL will return the "Berlin photograph" collection object matches sorted by date and starting with the second set of 20.
 
+Responses are formatted as JSON.
+
 ### Detail
 
 The detail endpoint returns all content for a specific item. Items are selected using numeric ids. These ids are used in Exchange resource URLs and returned by the search service.
@@ -38,9 +40,10 @@ The search API is invoked using a URL in this format:
 
 `https://[server]/api/detail/[id]`
 
-For example `https://[server]/api/detail/10557` will return this:
+For example `https://[server]/api/detail/10557` will return this JSON:
 
-`{
+```json
+{
     "api_version": 1.0,
     "generated": "2020-05-01T11:20:20-04:00",
     "data": {
@@ -86,7 +89,8 @@ For example `https://[server]/api/detail/10557` will return this:
         ],
         "type": "Collection object"
     }
-}`
+}
+```
 
 
 ## Authentication
