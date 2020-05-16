@@ -101,6 +101,27 @@ The search endpoint `query` parameter supports the [Lucene search syntax](https:
 
 | Field  | Type  |  Description | 
 |---|---|---|
-|   |   |   |
-|   |   |   |  
-|   |   |   |   
+| title  |   |   |
+| subtitle  |   |   |  
+|  resource_type |   |   |  
+|  copyright_license |   |   |  
+|  copyright_notes |   |   |  
+|  body_text |   |   |  
+|  author_name |   |   |  
+|  collection_identifier |   |   |  
+|  on_display |   |   |  
+|  location |   |   |  
+|  artist |   |   |  
+|  artist_nationality |   |   |  
+|  artist_gender |   |   |  
+|  classification |   |   |  
+|  additional_classification |   |   |  
+|  medium |   |   |   
+|  support |   |   |   
+|  medium_and_support_display |   |   |   
+|  style |   |   |   
+|  collection_area |   |   |   
+|  subject_matter |   |   |   
+|  keywords |   |   |   
+|  physical_description |   |   |   
+|  credit_line |   |   |   
