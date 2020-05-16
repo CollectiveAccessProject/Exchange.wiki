@@ -96,3 +96,11 @@ For example `https://[server]/api/detail/10557` will return this JSON:
 No authentication is required to use the API. Without authentication only publicly accessible items will be returned. If the API is used within the context of an authenticated session, the API will return any item to which the currently authenticated user has access.
 
 ## Search syntax
+
+The search endpoint `query` parameter supports the [Lucene search syntax](https://www.elastic.co/guide/en/elasticsearch/reference/6.8/query-dsl-query-string-query.html#query-string-syntax). All Exchange fields are searchable, along with several calculated values:
+
+| Field  | Type  |  Description | 
+|---|---|---|
+|   |   |   |
+|   |   |   |  
+|   |   |   |   
