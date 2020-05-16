@@ -120,11 +120,11 @@ The search endpoint `query` parameter supports the [Lucene search syntax](https:
 |  additional_classification |  text |   |  
 |  medium | text  |   |   
 |  support | text  |   |   
-|  medium_and_support_display |  text | Medium and support description for display  |   
+|  medium_and_support_display |  text | Medium and support description for display.  |   
 |  style |  text |   |   
 |  collection_area | text  |   |   
 |  subject_matter | text |   |   
 |  keywords | text  |   |    
 |  credit_line |  text |   |   
-|  start_date |   |   |   
-|  end_date |   |   |  
+|  date_created | text  | Date of creation for collection objects. Can be year or delimited date. Ex. "1950", "4/1975", "4/1/1975" |   
+
