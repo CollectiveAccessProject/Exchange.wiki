@@ -107,9 +107,10 @@ The search endpoint `query` parameter supports the [Lucene search syntax](https:
 |  resource_type |  integer | Use Resources => 1; Collections => 2; Collection objects => 3|  
 |  copyright_license | integer  | Use All Rights Reserved =>  0; Creative Commons by-nc-sa => 1; Creative Commons by-nc => 2; Creative Commons by-nc-nd => 3; Creative Commons by => 4; Creative Commons by-sa => 5; Creative Commons by-nd => 6; No copyright restrictions => 7; United States Government work => 8; Web Use Permitted => 9  |  
 |  copyright_notes |  text |   |  
-|  body_text |  text |   |  
-|  author_name | text  |   |  
-|  collection_identifier | text  |   |  
+|  body_text |  text | The primary text for the resource or collection. For collection objects this field will contain formattted text fully describing the object. Some of this text will be duplicative of other available fields.  |  
+|  author_name | text  |  Name of resource author, if specified. |  
+|  affiliation |  text |  Affiliation of resource author, if specified.  |   
+|  collection_identifier | text  | Accession number of collection object. Not set for resources and collections.  |  
 |  on_display | integer | May be 0 or 1. 1 indicates item is on display.  |  
 |  location | text |   |  
 |  artist |  text | Name of artists. When multiple artists are associated, names will be returned as a semicolon-separated list.   |  
@@ -119,12 +120,11 @@ The search endpoint `query` parameter supports the [Lucene search syntax](https:
 |  additional_classification |  text |   |  
 |  medium | text  |   |   
 |  support | text  |   |   
-|  medium_and_support_display |  text |   |   
+|  medium_and_support_display |  text | Medium and support description for display  |   
 |  style |  text |   |   
-|  collection_area |   |   |   
+|  collection_area | text  |   |   
 |  subject_matter | text |   |   
 |  keywords | text  |   |    
 |  credit_line |  text |   |   
 |  start_date |   |   |   
 |  end_date |   |   |  
-|  affiliation |  text |   |   
