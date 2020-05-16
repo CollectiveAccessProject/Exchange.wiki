@@ -103,8 +103,23 @@ The search endpoint `query` parameter supports the [Lucene search syntax](https:
 |---|---|---|
 | title  | text   |   |
 | subtitle  | text  |   |  
-|  resource_type |   |   |  
-|  copyright_license |   |   |  
+|  physical_description |  text |   |  
+|  resource_type |  integer | Use 
+* Resources => 1
+* Collections => 2
+* Collection objects => 3|  
+|  copyright_license | integer  | Use 
+
+* All Rights Reserved =>  0
+* Creative Commons by-nc-sa => 1
+* Creative Commons by-nc => 2
+* Creative Commons by-nc-nd => 3
+* Creative Commons by => 4
+* Creative Commons by-sa => 5
+* Creative Commons by-nd => 6
+* No copyright restrictions => 7
+* United States Government work => 8
+* Web Use Permitted => 9  |  
 |  copyright_notes |  text |   |  
 |  body_text |  text |   |  
 |  author_name | text  |   |  
@@ -116,15 +131,14 @@ The search endpoint `query` parameter supports the [Lucene search syntax](https:
 |  artist_gender |  text | Gender of artist. When multiple artists are associated, corresponding genders will be separated with semicolons.  |  
 |  classification | text  |   |  
 |  additional_classification |  text |   |  
-|  medium |   |   |   
-|  support |   |   |   
-|  medium_and_support_display |   |   |   
-|  style |   |   |   
+|  medium | text  |   |   
+|  support | text  |   |   
+|  medium_and_support_display |  text |   |   
+|  style |  text |   |   
 |  collection_area |   |   |   
-|  subject_matter |   |   |   
-|  keywords |   |   |   
-|  physical_description |   |   |   
-|  credit_line |   |   |   
+|  subject_matter | text |   |   
+|  keywords | text  |   |    
+|  credit_line |  text |   |   
 |  start_date |   |   |   
 |  end_date |   |   |  
-|  affiliation |   |   |   
+|  affiliation |  text |   |   
