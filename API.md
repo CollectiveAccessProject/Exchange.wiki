@@ -2,7 +2,7 @@ The Exchange provides an API for searching on and retrieving resources, collecti
 
 ### Search
 
-The search endpoint performs searches on Exchange items using the same engine and indexes at the site search. The endpoint can return Exchange resources, collections or collection objects. 
+The search endpoint performs searches on Exchange items using the same engine and indexes at the site search. The endpoint can return Exchange resources, collections or collection objects. All responses are formatted as JSON.
 
 The search API is invoked using a URL in this format:
 
@@ -28,9 +28,7 @@ Options other than `item_type` and `query` can be appended to the URL as paramet
 
 `https://[server]/api/search/collection_objects/berlin+photographs?sort=start_date&limit=20&page=2`
 
-This URL will return the "Berlin photograph" collection object matches sorted by date and starting with the second set of 20.
-
-Responses are formatted as JSON.
+This URL will return the "Berlin photograph" collection object matches sorted by date and starting with the second set of 20. Searches on words or phrases perform a full-text search. Field-level searches, boolean combinations and other options are supported through the Lucene search syntax, described in more detail below
 
 ### Detail
 
@@ -96,3 +94,5 @@ For example `https://[server]/api/detail/10557` will return this JSON:
 ## Authentication
 
 No authentication is required to use the API. Without authentication only publicly accessible items will be returned. If the API is used within the context of an authenticated session, the API will return any item to which the currently authenticated user has access.
+
+## Search syntax
