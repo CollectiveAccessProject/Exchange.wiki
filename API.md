@@ -101,21 +101,21 @@ The search endpoint `query` parameter supports the [Lucene search syntax](https:
 
 | Field  | Type  |  Description | 
 |---|---|---|
-| title  |   |   |
-| subtitle  |   |   |  
+| title  | text   |   |
+| subtitle  | text  |   |  
 |  resource_type |   |   |  
 |  copyright_license |   |   |  
-|  copyright_notes |   |   |  
-|  body_text |   |   |  
-|  author_name |   |   |  
-|  collection_identifier |   |   |  
-|  on_display |   |   |  
-|  location |   |   |  
-|  artist |   |   |  
-|  artist_nationality |   |   |  
-|  artist_gender |   |   |  
-|  classification |   |   |  
-|  additional_classification |   |   |  
+|  copyright_notes |  text |   |  
+|  body_text |  text |   |  
+|  author_name | text  |   |  
+|  collection_identifier | text  |   |  
+|  on_display | integer | May be 0 or 1. 1 indicates item is on display.  |  
+|  location | text |   |  
+|  artist |  text | Name of artists. When multiple artists are associated, names will be returned as a semicolon-separated list.   |  
+|  artist_nationality | text  |  Nationality of artist. When multiple artists are associated, corresponding nationalities will be separated with semicolons. |  
+|  artist_gender |  text | Gender of artist. When multiple artists are associated, corresponding genders will be separated with semicolons.  |  
+|  classification | text  |   |  
+|  additional_classification |  text |   |  
 |  medium |   |   |   
 |  support |   |   |   
 |  medium_and_support_display |   |   |   
@@ -125,3 +125,6 @@ The search endpoint `query` parameter supports the [Lucene search syntax](https:
 |  keywords |   |   |   
 |  physical_description |   |   |   
 |  credit_line |   |   |   
+|  start_date |   |   |   
+|  end_date |   |   |  
+|  affiliation |   |   |   
