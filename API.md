@@ -136,3 +136,16 @@ If you are querying on multiple words enclose them with quotes to ensure all wor
 
 ```title:"female figure"```
 
+When searching on text, multiple words are logically AND'ed together – only records with all of the words are returned. The same holds for field-specific searches. To logically OR searches use the OR operator:
+
+```title:"female figure" OR subtitle:"female figure"```
+
+In this case, records matching the phrase is either "title" or "subtitle" will be returned.
+
+Wildcard searches can be run on individual terms, using ? to replace a single character, and * to replace any number of characters:
+
+```title:"fem*"```
+
+Would return any record with a word in the title starting with "fem"
+
+For additional information about search syntax see the [Lucene search syntax reference](https://www.elastic.co/guide/en/elasticsearch/reference/6.8/query-dsl-query-string-query.html#query-string-syntax).
