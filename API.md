@@ -128,3 +128,11 @@ The search endpoint `query` parameter supports the [Lucene search syntax](https:
 |  credit_line |  text |   |   
 |  date_created | text  | Date of creation for collection objects. Can be year or delimited date. Ex. "1950", "4/1975", "4/1/1975" |   
 
+By default, any text is searched for across all available fields. To restrict a search to a specific field ("title" for instance) prefix the text with the field name an a colon:
+
+```title:female```
+
+If you are querying on multiple words enclose them with quotes to ensure all words associate with the prefix:
+
+```title:"female figure"```
+
