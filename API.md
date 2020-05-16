@@ -104,22 +104,8 @@ The search endpoint `query` parameter supports the [Lucene search syntax](https:
 | title  | text   |   |
 | subtitle  | text  |   |  
 |  physical_description |  text |   |  
-|  resource_type |  integer | Use 
-Resources => 1
-Collections => 2
-Collection objects => 3|  
-|  copyright_license | integer  | Use 
-
-All Rights Reserved =>  0
-Creative Commons by-nc-sa => 1
-Creative Commons by-nc => 2
-Creative Commons by-nc-nd => 3
-Creative Commons by => 4
-Creative Commons by-sa => 5
-Creative Commons by-nd => 6
-No copyright restrictions => 7
-United States Government work => 8
-Web Use Permitted => 9  |  
+|  resource_type |  integer | Use Resources => 1; Collections => 2; Collection objects => 3|  
+|  copyright_license | integer  | Use All Rights Reserved =>  0; Creative Commons by-nc-sa => 1; Creative Commons by-nc => 2; Creative Commons by-nc-nd => 3; Creative Commons by => 4; Creative Commons by-sa => 5; Creative Commons by-nd => 6; No copyright restrictions => 7; United States Government work => 8; Web Use Permitted => 9  |  
 |  copyright_notes |  text |   |  
 |  body_text |  text |   |  
 |  author_name | text  |   |  
