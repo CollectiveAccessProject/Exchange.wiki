@@ -28,7 +28,7 @@ Options other than `item_type` and `query` can be appended to the URL as paramet
 
 `https://[server]/api/search/collection_objects/berlin+photographs?sort=start_date&limit=20&page=2`
 
-This URL will return the "Berlin photograph" collection object matches sorted by date and starting with the second set of 20. Searches on words or phrases perform a full-text search. Field-level searches, boolean combinations and other options are supported through the Lucene search syntax, described in more detail below
+This URL will return the "Berlin photograph" collection object matches sorted by date and starting with the second set of 20. Searches on words or phrases perform a full-text search. Field-level searches, boolean combinations and other options are supported through the [Lucene search syntax](https://www.elastic.co/guide/en/elasticsearch/reference/6.8/query-dsl-query-string-query.html#query-string-syntax), described in more detail below
 
 ### Detail
 
