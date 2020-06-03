@@ -2,9 +2,9 @@ The Exchange provides an API for searching on and retrieving resources, collecti
 
 ### Search
 
-The search endpoint performs searches on Exchange items using the same engine and indexes at the site search. The endpoint can return Exchange resources, collections or collection objects. All responses are formatted as JSON.
+The `search` endpoint performs searches on Exchange items using the same engine and indexes at the site search. The endpoint can return Exchange resources, collections or collection objects. All responses are formatted as JSON.
 
-The search API is invoked using a URL in this format:
+The `search` endpoint is invoked using a URL in this format:
 
 `https://[server]/api/search/[item_type]/[query]`
 
@@ -32,9 +32,9 @@ This URL will return the "Berlin photograph" collection object matches sorted by
 
 ### Detail
 
-The detail endpoint returns all content for a specific item. Items are selected using numeric ids. These ids are used in Exchange resource URLs and returned by the search service.
+The `detail` endpoint returns all content for a specific item. Items are selected using numeric ids. These ids are used in Exchange resource URLs and returned by the search service.
 
-The detail endpoint is invoked using a URL in this format:
+The `detail` endpoint is invoked using a URL in this format:
 
 `https://[server]/api/detail/[id]`
 
