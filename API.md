@@ -34,7 +34,7 @@ This URL will return the "Berlin photograph" collection object matches sorted by
 
 The detail endpoint returns all content for a specific item. Items are selected using numeric ids. These ids are used in Exchange resource URLs and returned by the search service.
 
-The search API is invoked using a URL in this format:
+The detail endpoint is invoked using a URL in this format:
 
 `https://[server]/api/detail/[id]`
 
@@ -90,6 +90,56 @@ For example `https://[server]/api/detail/10557` will return this JSON:
 }
 ```
 
+### Media
+
+The `media` endpoint returns additional information for media referenced in the `search` and `detail` endpoints. Media is selected using numeric media ids return in the other service calls.
+
+The media endpoint is invoked using a URL in this format:
+
+`https://[server]/api/media/[id]`
+
+For example `https://[server]/api/media/68180` will return this JSON:
+
+```json
+{
+    "api_version": 1.0,
+    "generated": "2020-06-03T12:46:48-04:00",
+    "data": {
+        "id": 68180,
+        "slug": "representation-40694-1",
+        "resource_id": 7973,
+        "caption": "<strong>Dmitri Baltermants<br /></strong><strong>Agfa, Berlin<br /></strong>gelatin silver print on paper<br />16 in x 20 in (40.64 cm x 50.8 cm)<br />Gift of Mr. and Mrs. James Agah, Class of 1989 (BBA)",
+        "copyright_license": "All Rights Reserved",
+        "copyright_notes": "1",
+        "access": 1,
+        "alt_text": "A man in uniform and heavy coat looks to his right as he stands posed next to a broken sign and broken mannequins in the rubble-filled street of Berlin.",
+        "media_type": "CollectiveaccessLink",
+        "collection_identifier": "2012/2.77",
+        "resource_link": "http://exchange.whirl-i-gig.com:8084/resources/7973",
+        "icon": "http://exchange.whirl-i-gig.com:8084/media/W1siZiIsIjIwMjAvMDUvMjAvczdoMXcxdWF5X2RlZmF1bHQuanBnIl1d?sha=ecfcdcc2cccd79af",
+        "largeicon": "http://exchange.whirl-i-gig.com:8084/media/W1siZiIsIjIwMjAvMDUvMjAvczdoMXcxdWF5X2RlZmF1bHQuanBnIl1d?sha=ecfcdcc2cccd79af",
+        "quarter": "http://exchange.whirl-i-gig.com:8084/media/W1siZiIsIjIwMjAvMDUvMjAvczdoMXcxdWF5X2RlZmF1bHQuanBnIl1d?sha=ecfcdcc2cccd79af",
+        "thumbnail": "http://exchange.whirl-i-gig.com:8084/media/W1siZiIsIjIwMjAvMDUvMjAvczdoMXcxdWF5X2RlZmF1bHQuanBnIl1d?sha=ecfcdcc2cccd79af",
+        "medium": "http://exchange.whirl-i-gig.com:8084/media/W1siZiIsIjIwMjAvMDUvMjAvczdoMXcxdWF5X2RlZmF1bHQuanBnIl1d?sha=ecfcdcc2cccd79af",
+        "mediumlarge": "http://exchange.whirl-i-gig.com:8084/media/W1siZiIsIjIwMjAvMDUvMjAvczdoMXcxdWF5X2RlZmF1bHQuanBnIl1d?sha=ecfcdcc2cccd79af",
+        "large": "http://exchange.whirl-i-gig.com:8084/media/W1siZiIsIjIwMjAvMDUvMjAvczdoMXcxdWF5X2RlZmF1bHQuanBnIl1d?sha=ecfcdcc2cccd79af"
+    }
+}
+```
+Media URLs are returned for versions at various sizes:
+
+* icon (72px x 72px)
+* largeicon (120px x 120px)
+* quarter (235px x 235px)
+* thumbnail (240px x 200px)
+* medium (400px x 400px)
+* mediumlarge (800px x 800px)
+* large (1000px x 1000px)
+* huge (2000px x 2000px)
+* realhuge (4000px x 4000px)
+* original (a URL to the originally uploaded media)
+
+For collection images, Flickr images and Exchange-hosted files all URLs will point to resources on the Exchange server. For other media, the `original` URL will point to the media source (Eg. a Youtube link) while the other versions will point to static preview images generated on the Exchange server.
 
 ## Authentication
 
