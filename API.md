@@ -141,6 +141,8 @@ Media URLs are returned for versions at various sizes:
 
 For collection images, Flickr images and Exchange-hosted files all URLs will point to resources on the Exchange server. For other media, the `original` URL will point to the media source (Eg. a Youtube link) while the other versions will point to static preview images generated on the Exchange server.
 
+For media with copyright status set to "All Rights Reserved", only media versions less than 1000px in size available.
+
 ## Authentication
 
 No authentication is required to use the API. Without authentication only publicly accessible items will be returned. If the API is used within the context of an authenticated session, the API will return any item to which the currently authenticated user has access.
