@@ -94,7 +94,7 @@ For example `https://[server]/api/detail/10557` will return this JSON:
 
 The `media` endpoint returns additional information for media referenced in the `search` and `detail` endpoints. Media is selected using numeric media ids return in the other service calls.
 
-The media endpoint is invoked using a URL in this format:
+The `media` endpoint is invoked using a URL in this format:
 
 `https://[server]/api/media/[id]`
 
