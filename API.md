@@ -179,7 +179,7 @@ The search endpoint `query` parameter supports the [Lucene search syntax](https:
 |  keywords | text  |   |    
 |  credit_line |  text |   |   
 |  date_created | text  | Historical date of creation for collection objects. Can be year or delimited date. Ex. "1950", "4/1975", "4/1/1975" |  
-|  created | date | Date resource was created. Can be single ISO 8601 year, year-month or year-month-day. Ranges of years or dates may also be specified using providing start and end dates separated with a slash ("/"). Ex. `created:2020`, `created:2018/2020`, `created:2020-05`, `created:2020-05-01/2020-06-25`|
+|  created | date | Date resource was created. Can be single ISO 8601 year, year-month or year-month-day. Ranges of years or dates may also be specified using providing start and end dates separated with a dash ("-"). Ex. `created:2020`, `created:2018-2020`, `created:2020-05`, `created:2020-05-01-2020-06-25`. Do not include spaces in date expressions.|
 | updated | date | Date resource was lat updated. Uses the same syntax as `created` for specification of date or date range.
 
 By default, any text is searched for across all available fields. To restrict a search to a specific field ("title" for instance) prefix the text with the field name an a colon:
